@@ -1,0 +1,10 @@
+"step","n"
+"原始合并表 (5 cycles, G/H/I/J + P_)",54716
+"Age >= 20",31849
+"+ not pregnant (excl RIDEXPRG==1 only)",31515
+"+ PBCD 5 metals 完整 (Pb/Cd/Hg/Se/Mn)",23224
+"+ BIOPRO (AST/ALT/Alb) + CBC PLT",22590
+"主分析 cohort 候选 (2011-2018 only, 剔 P_)",14832
+"最终核心协变量完整 (剔 1660)",13172
+"Mortality-linked cohort (2011-2018 ELIGSTAT==1)",13149
+"P_ Pre-pandemic sensitivity (S5 截面)",6599

@@ -1,0 +1,11 @@
+"outcome","direction","metal","weight"
+"FIB-4 (log, age+AST)","positive","LBXBCD",0.484241490861887
+"FIB-4 (log, age+AST)","positive","LBXBPB",0.334688659005671
+"FIB-4 (log, age+AST)","positive","LBXTHG",0.181069850132442
+"FIB-4 (log, age+AST)","negative","LBXBSE",0.907141631071035
+"FIB-4 (log, age+AST)","negative","LBXBMN",0.0928583689289653
+"APRI (log, AST no-age)","positive","LBXBPB",0.341315964105385
+"APRI (log, AST no-age)","positive","LBXTHG",0.253849498387789
+"APRI (log, AST no-age)","positive","LBXBCD",0.251838248564337
+"APRI (log, AST no-age)","positive","LBXBMN",0.145552009473273
+"APRI (log, AST no-age)","positive","LBXBSE",0.00744427946921552

@@ -1,0 +1,13 @@
+# raw NHANES data (public domain — re-download via script 01)
+data/raw/
+
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+Thumbs.db
+.DS_Store
+
+*.docx
+*.zip
